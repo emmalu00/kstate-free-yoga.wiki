@@ -7,7 +7,9 @@ Therefore, I decided to create an application aimed at centralizing information 
 
 ## Tech Stack
 **Database -** The database and server was set up using Microsoft Azure. SQL Server was utilized to manage the database and perform necessary tasks. 
+
 **Backend API -** CRUD operations were written in C# using the ASP .NET Core Web API.
+
 **Frontend -** Vue.js was used in conjunction with the Vuetify UI library. 
 
 
